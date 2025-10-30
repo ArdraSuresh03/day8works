@@ -1,0 +1,11 @@
+{% extends 'shared/base.html' %}
+
+{% block title %}About - My Website{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h2>About Us</h2>
+  <p>This website is created using Django with love 💙</p>
+  <a href="{% url 'home' %}" class="btn">Back to Home</a>
+</div>
+{% endblock %}
